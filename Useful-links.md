@@ -8,12 +8,14 @@
 [Encryption vs Encoding](https://danielmiessler.com/study/encoding-encryption-hashing-obfuscation/)
 
 ### Barebones demo with Express and jsonwebtoken
-[Simple Server](https://auth0.com/learn/token-based-authentication-made-easy/)  
+[Simple Tutorial](https://auth0.com/learn/token-based-authentication-made-easy/) 
+[Simple demo](https://github.com/blackslate/JWT_demo/blob/main/server.js)   
 [Simple REPL](https://repl.it/join/ptfgytpb-blackslate)  
-[Simple demo](https://github.com/blackslate/JWT_demo/blob/main/server.js)
 
 ### Tutorial: Creating an Authorization header with Postman
 [Tutorial](https://dev.to/loopdelicious/using-jwt-to-authenticate-and-authorize-requests-in-postman-3a5h)  
+[Tutorial repo](https://github.com/auth0-blog/nodejs-jwt-authentication-sample)
+
 [Managing Postman Environments](https://learning.postman.com/docs/sending-requests/managing-environments/)  
 [Postman JavaScript Reference](https://learning.postman.com/docs/writing-scripts/script-references/postman-sandbox-api-reference/#the-pm-object)  
 [Test Collection](https://documenter.getpostman.com/view/3232248/auth0-nodejs-jwt-auth/7LnAi4o)  
