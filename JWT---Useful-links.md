@@ -25,6 +25,9 @@
 [express](https://www.npmjs.com/package/express)  
 [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken)  
 [express-jwt](https://github.com/auth0/express-jwt) 
+[base64url](https://www.npmjs.com/package/base64url)  
+[jws](https://www.npmjs.com/package/jws)  
+[jwa](https://www.npmjs.com/package/jwa)  
 
 
 # Carol Dweck: Effort vs Talent
