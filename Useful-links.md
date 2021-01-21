@@ -10,6 +10,7 @@
 ### Barebones demo with Express and jsonwebtoken
 [Simple Server](https://auth0.com/learn/token-based-authentication-made-easy/)  
 [Simple REPL](https://repl.it/join/ptfgytpb-blackslate)  
+[Simple demo](https://github.com/blackslate/JWT_demo/blob/main/server.js)
 
 ### Tutorial: Creating an Authorization header with Postman
 [Tutorial](https://dev.to/loopdelicious/using-jwt-to-authenticate-and-authorize-requests-in-postman-3a5h)  
