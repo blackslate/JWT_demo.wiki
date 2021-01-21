@@ -5,7 +5,7 @@
 [JWT Debugger](https://jwt.io/#debugger-io)  
 
 ### About the techniques used to create a JWT
-[Encryption vs Encoding](https://danielmiessler.com/study/encoding-encryption-hashing-obfuscation/)]
+[Encryption vs Encoding](https://danielmiessler.com/study/encoding-encryption-hashing-obfuscation/)
 
 ### Barebones demo with Express and jsonwebtoken
 [Simple Server](https://auth0.com/learn/token-based-authentication-made-easy/)  
