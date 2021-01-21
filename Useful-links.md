@@ -2,7 +2,7 @@
 ### About JSON Web Tokens (JWT)
 [Get JWT Handbook](https://auth0.com/resources/ebooks/jwt-handbook)  
 [JWT on Wikipedia](https://en.wikipedia.org/wiki/JSON_Web_Token)  
-[JWT Debugger](https://jwt.io/#debugger-io)  
+[JWT Debugger](https://jwt.io#debugger-io)  
 
 ### About the techniques used to create a JWT
 [Encryption vs Encoding](https://danielmiessler.com/study/encoding-encryption-hashing-obfuscation/)
