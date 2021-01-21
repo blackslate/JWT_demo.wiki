@@ -1,4 +1,4 @@
-# RESOURCES
+# Resources
 ### About JSON Web Tokens (JWT)
 [Get JWT Handbook](https://auth0.com/resources/ebooks/jwt-handbook)  
 [JWT on Wikipedia](https://en.wikipedia.org/wiki/JSON_Web_Token)  
@@ -20,4 +20,21 @@
 ### npm 
 [express](https://www.npmjs.com/package/express)  
 [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken)  
-[express-jwt](https://github.com/auth0/express-jwt)  
+[express-jwt](https://github.com/auth0/express-jwt) 
+
+
+# Challenge
+Create a barebones HTML page that uses [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest) to retrieve a quote from http://localhost:3001/api/protected/random-quote. (This page is served by the app you used for the Postman tutorial).
+
+Tips:
+* The [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest) object allows you to send requests to a server from a page in a browser, and to add headers to the request.
+* Use [open('POST', url) and send(params)](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/setRequestHeader) to pass username and password and retrieve a token
+* Use [setRequestHeader](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/setRequestHeader) to add the token to the quote request.
+
+<details><summary>Cheat</summary>
+<p>
+
+[Suggested solution](https://github.com/blackslate/JWT_sampler)
+
+</p>
+</details>
