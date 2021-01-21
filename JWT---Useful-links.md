@@ -1,5 +1,6 @@
 # Resources
 ### About JSON Web Tokens (JWT)
+[Introduction](https://jwt.io/introduction)  
 [Get JWT Handbook](https://auth0.com/resources/ebooks/jwt-handbook)  
 [JWT on Wikipedia](https://en.wikipedia.org/wiki/JSON_Web_Token)  
 [JWT Debugger](https://jwt.io#debugger-io)  
