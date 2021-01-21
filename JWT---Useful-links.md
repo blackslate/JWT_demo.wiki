@@ -5,9 +5,6 @@
 [JWT on Wikipedia](https://en.wikipedia.org/wiki/JSON_Web_Token)  
 [JWT Debugger](https://jwt.io#debugger-io)  
 
-### About the techniques used to create a JWT
-[Encryption vs Encoding](https://danielmiessler.com/study/encoding-encryption-hashing-obfuscation/)
-
 ### Barebones demo with Express and jsonwebtoken
 [Simple Tutorial](https://auth0.com/learn/token-based-authentication-made-easy/)  
 [Simple repo](https://github.com/blackslate/JWT_demo/blob/main/server.js)   
@@ -30,8 +27,12 @@
 [jws](https://www.npmjs.com/package/jws)  
 [jwa](https://www.npmjs.com/package/jwa)  
 
+# Concepts
+[Encryption vs Encoding](https://danielmiessler.com/study/encoding-encryption-hashing-obfuscation/)  
+[Stateless vs Stateful](https://blog.dreamfactory.com/stateful-vs-stateless-web-app-design/)  
 
-# Carol Dweck: Effort vs Talent
+# Effort vs Talent
+Carol Dweck:  
 [The Effect of Praise on Mindsets](https://www.youtube.com/watch?v=TTXrV0_3UjY)  
 [A Study on Praise and Mindsets](https://www.youtube.com/watch?v=NWv1VdDeoRY)  
 
