@@ -8,8 +8,8 @@
 [Encryption vs Encoding](https://danielmiessler.com/study/encoding-encryption-hashing-obfuscation/)
 
 ### Barebones demo with Express and jsonwebtoken
-[Simple Tutorial](https://auth0.com/learn/token-based-authentication-made-easy/) 
-[Simple demo](https://github.com/blackslate/JWT_demo/blob/main/server.js)   
+[Simple Tutorial](https://auth0.com/learn/token-based-authentication-made-easy/)  
+[Simple repo](https://github.com/blackslate/JWT_demo/blob/main/server.js)   
 [Simple REPL](https://repl.it/join/ptfgytpb-blackslate)  
 
 ### Tutorial: Creating an Authorization header with Postman
