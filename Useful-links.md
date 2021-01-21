@@ -16,7 +16,7 @@
 [Tutorial](https://dev.to/loopdelicious/using-jwt-to-authenticate-and-authorize-requests-in-postman-3a5h)  
 [Managing Postman Environments](https://learning.postman.com/docs/sending-requests/managing-environments/)  
 [Postman JavaScript Reference](https://learning.postman.com/docs/writing-scripts/script-references/postman-sandbox-api-reference/#the-pm-object)  
-[Test Collection](https://documenter.getpostman.com/view/3232248/auth0-nodejs-jwt-auth/7LnAi4o)
+[Test Collection](https://documenter.getpostman.com/view/3232248/auth0-nodejs-jwt-auth/7LnAi4o)  
 [Online Workspace](https://web.postman.co/workspace/My-Workspace~a0ad5cb8-7770-45f5-8942-7ade1e2143bb/collection/14136191-8add891b-658e-4001-bbdf-d7637469c4b8?ctx=documentation)  
 
 ### npm 
