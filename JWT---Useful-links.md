@@ -27,6 +27,10 @@
 [express-jwt](https://github.com/auth0/express-jwt) 
 
 
+# Carol Dweck: Effort vs Talent
+[The Effect of Praise on Mindsets](https://www.youtube.com/watch?v=TTXrV0_3UjY)  
+[A Study on Praise and Mindsets](https://www.youtube.com/watch?v=NWv1VdDeoRY)  
+
 # Challenge
 Create a barebones HTML page that uses [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest) to retrieve a quote from http://localhost:3001/api/protected/random-quote. (This page is served by the app you used for the Postman tutorial).
 
